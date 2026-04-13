@@ -2,6 +2,15 @@
   "hooks": {
     "SessionStart": [
       {
+        "matcher": "startup|clear|compact",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "CLAUDE_PLUGIN_ROOT=.claude/superpowers bash .claude/superpowers/hooks/session-start"
+          }
+        ]
+      },
+      {
         "hooks": [
           {
             "type": "command",
